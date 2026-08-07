@@ -1,20 +1,170 @@
-<h1>🚗 Registro de Vehículos</h1>
+<!DOCTYPE html>
+<html lang="es">
 
-<p>Seleccioná el vehículo que retirás.</p>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<a href="https://wa.me/5492984641519?text=Retiro%20veh%C3%ADculo%20Fiorino">
-<button class="fiorino">🚐 Fiorino</button>
+<title>Registro de Vehículos</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eef2f6;
+    padding:20px;
+}
+
+.container{
+    max-width:500px;
+    margin:auto;
+}
+
+.logo{
+    width:220px;
+    display:block;
+    margin:25px auto;
+}
+
+h1{
+    text-align:center;
+    color:#0d3b66;
+    margin-bottom:8px;
+}
+
+.subtitulo{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+}
+
+.card{
+    display:block;
+    text-decoration:none;
+    color:#222;
+    background:white;
+    border-radius:18px;
+    padding:22px;
+    margin-bottom:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.10);
+    transition:.20s;
+}
+
+.card:hover{
+    transform:translateY(-3px);
+}
+
+.card:active{
+    transform:scale(.98);
+}
+
+.icono{
+    font-size:48px;
+}
+
+.nombre{
+    font-size:28px;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+.descripcion{
+    color:#666;
+    margin-top:8px;
+}
+
+.fiorino{
+    border-left:8px solid #0077cc;
+}
+
+.kangoo{
+    border-left:8px solid #2e7d32;
+}
+
+.mobi{
+    border-left:8px solid #ef6c00;
+}
+
+.footer{
+    text-align:center;
+    color:#999;
+    margin-top:25px;
+    font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="logo.png" class="logo">
+
+<h1>Registro de Vehículos</h1>
+
+<p class="subtitulo">
+Seleccioná el vehículo que retirás.
+</p>
+
+<a class="card fiorino"
+href="https://wa.me/5492984641519?text=Retiro%20veh%C3%ADculo%20Fiorino">
+
+<div class="icono">🚐</div>
+
+<div class="nombre">
+Fiorino
+</div>
+
+<div class="descripcion">
+Tocar para registrar el retiro
+</div>
+
 </a>
 
-<a href="https://wa.me/5492984641519?text=Retiro%20veh%C3%ADculo%20Kangoo">
-<button class="kangoo">🚙 Kangoo</button>
+<a class="card kangoo"
+href="https://wa.me/5492984641519?text=Retiro%20veh%C3%ADculo%20Kangoo">
+
+<div class="icono">🚙</div>
+
+<div class="nombre">
+Kangoo
+</div>
+
+<div class="descripcion">
+Tocar para registrar el retiro
+</div>
+
 </a>
 
-<a href="https://wa.me/5492984641519?text=Retiro%20veh%C3%ADculo%20Mobi">
-<button class="mobi">🚗 Mobi</button>
+<a class="card mobi"
+href="https://wa.me/5492984641519?text=Retiro%20veh%C3%ADculo%20Mobi">
+
+<div class="icono">🚗</div>
+
+<div class="nombre">
+Mobi
+</div>
+
+<div class="descripcion">
+Tocar para registrar el retiro
+</div>
+
 </a>
+
+<div class="footer">
+Sur Dental Insumos
+</div>
 
 </div>
 
 </body>
+
 </html>
